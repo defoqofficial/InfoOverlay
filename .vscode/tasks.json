@@ -1,0 +1,62 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "Validate Extension Manifest",
+            "type": "shell",
+            "command": "C:\\Program Files\\Blender Foundation\\Blender 5.1\\blender.exe",
+            "args": [
+                "--factory-startup",
+                "--command",
+                "extension",
+                "validate",
+                "${workspaceFolder}"
+            ],
+            "group": {
+                "kind": "build",
+                "isDefault": true
+            },
+            "presentation": {
+                "reveal": "always",
+                "panel": "new"
+            },
+            "problemMatcher": []
+        },
+        {
+            "label": "Build Extension Zip",
+            "type": "shell",
+            "command": "C:\\Program Files\\Blender Foundation\\Blender 5.1\\blender.exe",
+            "args": [
+                "--factory-startup",
+                "--command",
+                "extension",
+                "build",
+                "--output-dir",
+                "${workspaceFolder}"
+            ],
+            "group": "build",
+            "presentation": {
+                "reveal": "always",
+                "panel": "new"
+            },
+            "problemMatcher": []
+        },
+        {
+            "label": "Run Blender (Headless Test)",
+            "type": "shell",
+            "command": "C:\\Program Files\\Blender Foundation\\Blender 5.1\\blender.exe",
+            "args": [
+                "--factory-startup",
+                "--background",
+                "--python",
+                "${workspaceFolder}/tests/run_headless.py"
+            ],
+            "group": "test",
+            "presentation": {
+                "reveal": "always",
+                "panel": "new"
+            },
+            "problemMatcher": []
+        }
+    ]
+}

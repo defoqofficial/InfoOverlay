@@ -1,0 +1,26 @@
+schema_version = "1.0.0"
+id = "realtime_overlay"
+version = "1.0.0"
+name = "Realtime Overlay"
+tagline = "A real-time viewport overlay for mesh analysis in Blender 5.1"
+maintainer = "Developer <developer@example.com>"
+type = "add-on"
+
+# Compatibility settings
+# Blender 5.1 introduces Python 3.13 and VFX Platform 2026.
+blender_version_min = "5.1.0"
+
+# Optional fields
+license = [
+    "SPDX:GPL-3.0-or-later",
+]
+tags = [
+    "Mesh",
+    "Modeling",
+    "User Interface",
+]
+
+# Permissions required by the extension (modify if needed)
+[permissions]
+# files = "Explain here if your extension needs to read/write external files"
+# network = "Explain here if your extension needs network access"

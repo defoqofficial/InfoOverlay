@@ -1,0 +1,7 @@
+# Blender Python API stubs for autocomplete and linting
+# Note: You can install the fake-bpy-module for Blender 5.1 when available, 
+# or use the latest stable release (e.g. fake-bpy-module-4.2) for general API coverage.
+fake-bpy-module>=4.2.0
+
+# Testing framework
+pytest>=8.0.0
